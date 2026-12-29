@@ -11,7 +11,7 @@ export const site = {
   oldPortfolioRepo: "https://github.com/II3boody/portfolio",
   about: [
     "I studied accounting at South Valley University, where I learned to care about precision. Then I taught myself to code and trained at the National Telecommunication Institute. Today I build responsive, bilingual interfaces with Next.js, React and TypeScript.",
-    "I led the front-end team at the QuickGen hackathon, and I'm learning Node.js to write backends myself. Angular and Vue come next: once you understand components, state and routing, a new framework is mostly new syntax.",
+    "I led the front-end team at the QuickGen hackathon, then rebuilt Quick-Gen as a full-stack platform with my own Node.js and Express backend. Angular and Vue come next: once you understand components, state and routing, a new framework is mostly new syntax.",
   ],
   stats: { projects: 12 },
 };
@@ -47,6 +47,19 @@ export const projects: Project[] = [
     live: "https://moods-restaurant-xl4t.vercel.app/en",
     docs: "https://moods-restaurant.vercel.app/docs",
     repo: "https://github.com/II3boody/Moods-Restaurant",
+    featured: true,
+  },
+  {
+    title: "Quick-Gen",
+    summary: "A bilingual (Arabic/English) AI learning platform with learning paths, courses, student accounts and an admin dashboard — rebuilt from the original static QuickGen site into a full-stack app.",
+    problem: "The original QuickGen was a static site: no real accounts, no database, and content that could only change by editing code.",
+    built: "I rebuilt it end to end: a Next.js and SCSS frontend with Arabic/English and RTL, and an Express API on Neon PostgreSQL with Cloudinary image uploads, Gmail contact emails, Google and GitHub OAuth sign-in, OTP password reset, Swagger API docs, and admin and student dashboards with notifications.",
+    challenge: "Deploying the frontend and API as two separate Vercel projects and wiring everything between them: environment variables, CORS, OAuth callback URLs, and making Swagger work in a serverless environment.",
+    stack: ["Next.js", "React", "TypeScript", "SCSS", "Express", "Neon PostgreSQL", "Cloudinary", "OAuth", "Swagger"],
+    bg: "#0b0b1a", fg: "#f1f1ee", accent: "#8b7cf6",
+    live: "https://quick-gen-gray.vercel.app",
+    docs: "https://quick-gen.vercel.app/docs",
+    repo: "https://github.com/II3boody/Quick-Gen",
     featured: true,
   },
   {
@@ -88,8 +101,8 @@ export const projects: Project[] = [
 export const skills = [
   { group: "Build", items: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React", "Next.js"] },
   { group: "Styling", items: ["Tailwind CSS", "Sass", "CSS Modules"] },
-  { group: "Integration", items: ["REST APIs", "Axios", "i18n", "Git & GitHub"] },
-  { group: "Learning now", items: ["Node.js", "Angular", "Vue"] },
+  { group: "Integration", items: ["REST APIs", "Axios", "i18n", "Git & GitHub", "Node.js", "Express", "PostgreSQL", "Cloudinary", "OAuth"] },
+  { group: "Learning now", items: ["Angular", "Vue"] },
 ];
 
 export const numbers = [
